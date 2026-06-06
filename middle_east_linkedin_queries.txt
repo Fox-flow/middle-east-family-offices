@@ -1,0 +1,47 @@
+# Companies — UAE
+site:linkedin.com/company "family office" Dubai|United Arab Emirates
+site:linkedin.com/company "family office" "Abu Dhabi"|United Arab Emirates
+site:linkedin.com/company "single family office" UAE|United Arab Emirates
+site:linkedin.com/company "multi family office" UAE|United Arab Emirates
+site:linkedin.com/company "family office" Sharjah|United Arab Emirates
+
+# Companies — Saudi Arabia
+site:linkedin.com/company "family office" Riyadh|Saudi Arabia
+site:linkedin.com/company "family office" Jeddah|Saudi Arabia
+site:linkedin.com/company "family office" Dammam|Saudi Arabia
+site:linkedin.com/company "single family office" "Saudi Arabia"|Saudi Arabia
+site:linkedin.com/company "multi family office" "Saudi Arabia"|Saudi Arabia
+
+# Companies — Qatar
+site:linkedin.com/company "family office" Doha|Qatar
+site:linkedin.com/company "family office" Qatar|Qatar
+
+# Companies — Kuwait
+site:linkedin.com/company "family office" Kuwait|Kuwait
+site:linkedin.com/company "family office" "Kuwait City"|Kuwait
+
+# Companies — Bahrain
+site:linkedin.com/company "family office" Manama|Bahrain
+site:linkedin.com/company "family office" Bahrain|Bahrain
+
+# Companies — Oman
+site:linkedin.com/company "family office" Muscat|Oman
+site:linkedin.com/company "family office" Oman|Oman
+
+# Companies — Levant + Egypt + Turkey
+site:linkedin.com/company "family office" Amman|Jordan
+site:linkedin.com/company "family office" Beirut|Lebanon
+site:linkedin.com/company "family office" Cairo|Egypt
+site:linkedin.com/company "family office" Istanbul|Turkey
+
+# People — investment roles (UAE + KSA hubs)
+site:linkedin.com/in "family office" "investment director" Dubai|United Arab Emirates
+site:linkedin.com/in "family office" CIO Dubai|United Arab Emirates
+site:linkedin.com/in "family office" "managing director" "Abu Dhabi"|United Arab Emirates
+site:linkedin.com/in "family office" founder Dubai|United Arab Emirates
+site:linkedin.com/in "family office" "investment director" Riyadh|Saudi Arabia
+site:linkedin.com/in "family office" CIO Riyadh|Saudi Arabia
+site:linkedin.com/in "family office" "chief investment officer" Jeddah|Saudi Arabia
+site:linkedin.com/in "family office" principal Doha|Qatar
+site:linkedin.com/in "family office" "portfolio manager" Manama|Bahrain
+site:linkedin.com/in "family office" investor Muscat|Oman

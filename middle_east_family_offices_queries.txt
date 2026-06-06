@@ -1,0 +1,119 @@
+# GCC — UAE
+family office in Dubai, UAE
+single family office in Dubai, UAE
+multi family office in Dubai, UAE
+investment office in Dubai, UAE
+private investment office in Dubai, UAE
+wealth management family office in Dubai, UAE
+family office in Abu Dhabi, UAE
+single family office in Abu Dhabi, UAE
+multi family office in Abu Dhabi, UAE
+investment office in Abu Dhabi, UAE
+private investment office in Abu Dhabi, UAE
+wealth management family office in Abu Dhabi, UAE
+family office in Sharjah, UAE
+investment office in Sharjah, UAE
+family office in UAE
+investment office in UAE
+
+# GCC — Saudi Arabia
+family office in Riyadh, Saudi Arabia
+single family office in Riyadh, Saudi Arabia
+multi family office in Riyadh, Saudi Arabia
+investment office in Riyadh, Saudi Arabia
+private investment office in Riyadh, Saudi Arabia
+wealth management family office in Riyadh, Saudi Arabia
+family office in Jeddah, Saudi Arabia
+single family office in Jeddah, Saudi Arabia
+multi family office in Jeddah, Saudi Arabia
+investment office in Jeddah, Saudi Arabia
+private investment office in Jeddah, Saudi Arabia
+wealth management family office in Jeddah, Saudi Arabia
+family office in Dammam, Saudi Arabia
+investment office in Dammam, Saudi Arabia
+family office in Khobar, Saudi Arabia
+investment office in Khobar, Saudi Arabia
+family office in Saudi Arabia
+investment office in Saudi Arabia
+
+# GCC — Qatar
+family office in Doha, Qatar
+single family office in Doha, Qatar
+multi family office in Doha, Qatar
+investment office in Doha, Qatar
+private investment office in Doha, Qatar
+wealth management family office in Doha, Qatar
+family office in Qatar
+investment office in Qatar
+
+# GCC — Kuwait
+family office in Kuwait City, Kuwait
+single family office in Kuwait City, Kuwait
+multi family office in Kuwait City, Kuwait
+investment office in Kuwait City, Kuwait
+private investment office in Kuwait City, Kuwait
+wealth management family office in Kuwait City, Kuwait
+family office in Kuwait
+investment office in Kuwait
+
+# GCC — Bahrain
+family office in Manama, Bahrain
+single family office in Manama, Bahrain
+multi family office in Manama, Bahrain
+investment office in Manama, Bahrain
+private investment office in Manama, Bahrain
+wealth management family office in Manama, Bahrain
+family office in Bahrain
+investment office in Bahrain
+
+# GCC — Oman
+family office in Muscat, Oman
+single family office in Muscat, Oman
+multi family office in Muscat, Oman
+investment office in Muscat, Oman
+private investment office in Muscat, Oman
+wealth management family office in Muscat, Oman
+family office in Oman
+investment office in Oman
+
+# Levant
+family office in Amman, Jordan
+investment office in Amman, Jordan
+family office in Jordan
+investment office in Jordan
+family office in Beirut, Lebanon
+investment office in Beirut, Lebanon
+family office in Lebanon
+investment office in Lebanon
+
+# North Africa (MENA)
+family office in Cairo, Egypt
+single family office in Cairo, Egypt
+multi family office in Cairo, Egypt
+investment office in Cairo, Egypt
+private investment office in Cairo, Egypt
+wealth management family office in Cairo, Egypt
+family office in Alexandria, Egypt
+investment office in Alexandria, Egypt
+family office in Egypt
+investment office in Egypt
+
+# Turkey (often grouped with MENA capital markets)
+family office in Istanbul, Turkey
+single family office in Istanbul, Turkey
+multi family office in Istanbul, Turkey
+investment office in Istanbul, Turkey
+private investment office in Istanbul, Turkey
+wealth management family office in Istanbul, Turkey
+family office in Ankara, Turkey
+investment office in Ankara, Turkey
+family office in Turkey
+investment office in Turkey
+
+# Optional broader ME (uncomment if you want these in the run)
+# family office in Baghdad, Iraq
+# investment office in Baghdad, Iraq
+# family office in Tehran, Iran
+# investment office in Tehran, Iran
+# family office in Tel Aviv, Israel
+# investment office in Tel Aviv, Israel
